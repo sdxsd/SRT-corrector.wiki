@@ -8,6 +8,7 @@ Once you've got your API key you need to add it to your environment variables.
 On UNIX/UNIX-like systems it's easiest to add your API key to the environment as so:
 
 `echo 'export OPENAI_API_KEY="insert your key here between the parentheses" >> ~/[shell startup script]`
+
 Then run: 
 `source ~/[shell startup script]`
 #### Windows

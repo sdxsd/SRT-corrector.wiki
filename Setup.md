@@ -26,4 +26,4 @@ If a config does not already exist, you will be prompted whether or not you woul
 The location of the config is relative to your system:
 * Windows: C:\Users\[username]\AppData\Local\subtitle-corrector\config.json
 * GNU + Linux: /home/[username]/.config/subtitle-corrector/config.json
-* MacOS: ~/Library/Application Support/yourappname/config.json
+* MacOS: ~/Library/Application Support/subtitle-corrector/config.json

@@ -4,6 +4,7 @@ Running Subtitle Corrector requires three arguments in the following order:
 * --ofile [name of outputfile]
 * --prompt [path to a prompt file]
 An example command on GNU + Linux would look like:
+
 `./SRT-tui.py examplesubs.srt --ofile modified_example_subs.srt --prompt Prompts/mafioso.json`
 
 ## Through the GUI:

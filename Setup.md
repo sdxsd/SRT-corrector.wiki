@@ -25,6 +25,6 @@ The config is simply a .json file containing three values and titled "config.jso
 If a config does not already exist, you will be prompted whether or not you would like to have one auto-generated for you.
 
 The location of the config is relative to your system:
-* Windows: C:\Users\[username]\AppData\Local\subtitle-corrector\config.json
+* Windows: C:\Users\\[username]\AppData\Local\subtitle-corrector\config.json
 * GNU + Linux: /home/[username]/.config/subtitle-corrector/config.json
 * MacOS: ~/Library/Application Support/subtitle-corrector/config.json
